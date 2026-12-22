@@ -13,6 +13,22 @@ Campus LAN topology built in **GNS3** with **Cisco IOSv** routers (`R1`, `R2`) a
 ## Topology
 
 ![GNS3 Topology](topologie.png.png)
+## Network Configuration Evidence
+
+### HSRP Configuration - R1
+![HSRP R1](hsrp-R1.png.png)
+
+### HSRP Configuration - R2
+![HSRP R2](hsrp-R2.png.png)
+
+### LACP EtherChannel
+![LACP EtherChannel](lacp-po1.png.png)
+
+### Port Security Configuration
+![Port Security](port-security.png.png)
+
+### Spanning Tree Protocol
+![STP VLAN 10](stp-vlan10.png.png)
 
 ## IP Addressing Plan
 
