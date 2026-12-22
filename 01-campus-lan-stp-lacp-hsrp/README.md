@@ -29,3 +29,24 @@ Campus LAN topology built in **GNS3** with **Cisco IOSv** routers (`R1`, `R2`) a
 - `show interfaces trunk`: `802.1q` encapsulation carrying only VLANs `10,20,30`.
 - `show port-security`: 1 sticky MAC address enforced per access port and `err-disabled` shutdown verified on violation.
 - `show standby brief`: groups `10`, `20`, and `30` in `Active` (`P`) on `R1` and `Standby` on `R2`.
+
+## Testing & Verification Evidence
+
+### HSRP Failover and Failback
+R1 and R2 gateway redundancy was tested. R2 successfully became Active when R1 went down, and R1 regained the Active role after restoration.
+
+![HSRP Failover](evidence/hsrp-failover.png)
+
+![HSRP Failback](evidence/hsrp-failback.png)
+
+### EtherChannel Failover
+Connectivity was verified after shutting down one EtherChannel member.
+
+![EtherChannel Failover](evidence/etherchannel-failover.png)
+
+### Port Security Violation
+A new PC with a different MAC address was connected to a secured access port. The violation was detected and the port entered err-disabled state.
+
+![Port Security Violation](evidence/port-security-violation.png)
+
+![Port Security Status](evidence/port-security-status.png)
