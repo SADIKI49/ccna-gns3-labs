@@ -12,7 +12,7 @@ Campus LAN topology built in **GNS3** with **Cisco IOSv** routers (`R1`, `R2`) a
 
 ## Topology
 
-![GNS3 Topology](topologie.png)
+![GNS3 Topology](topologie.png.png)
 
 ## IP Addressing Plan
 
